@@ -267,9 +267,6 @@ export default function Home() {
                   </div>
                   <h3 className="font-bold text-[var(--foreground)] mb-2">{item.title}</h3>
                   <p className="text-sm text-[var(--muted)]">{item.desc}</p>
-                  {index === 2 && (
-                    <p className="text-sm font-bold text-[var(--foreground)] mt-2">{t('how.step3.bonus')}</p>
-                  )}
                 </div>
                 {index < 3 && (
                   <div className="hidden md:block absolute top-1/2 -right-3 w-6 text-[var(--accent)]/30 z-10">

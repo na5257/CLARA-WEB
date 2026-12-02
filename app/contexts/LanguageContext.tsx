@@ -50,7 +50,6 @@ const translations = {
     'how.step2.desc': 'Et kort møde hvor vi tjekker om forsøget passer til dig.',
     'how.step3.title': '12 ugers brug',
     'how.step3.desc': 'Du bruger lyslampen derhjemme ca. 1 time dagligt.',
-    'how.step3.bonus': 'Med mulighed for 12 måneder gratis brug efter studiet.',
     'how.step4.title': 'Opfølgning',
     'how.step4.desc': 'Opfølgningsbesøg efter forsøgsperioden.',
 
@@ -62,8 +61,6 @@ const translations = {
     'benefits.item2': 'Grundig ADHD-vurdering af specialister',
     'benefits.item3': 'Løbende støtte og opfølgning',
     'benefits.item4': 'Bidrag til forskning der kan hjælpe andre',
-    'benefits.item5': 'Fuldfører du studiet, kan du fortsætte med lampen gratis i 12 måneder',
-
     // Important info
     'important.title': 'Vigtigt at vide',
     'important.text': 'Forsøget er placebokontrolleret. Halvdelen af deltagerne får en aktiv lyslampe, og halvdelen får en lampe uden aktiv 40 Hz-stimulering. Hverken du eller forskerne ved, hvilken gruppe du er i.',
@@ -173,7 +170,6 @@ const translations = {
     'how.step2.desc': 'A short meeting to see if the study is right for you.',
     'how.step3.title': '12 Weeks of Use',
     'how.step3.desc': 'Use the light device at home for approx. 1 hour daily.',
-    'how.step3.bonus': 'With the option of 12 months free use after the study.',
     'how.step4.title': 'Follow-up',
     'how.step4.desc': 'Follow-up visit after the study period.',
 
@@ -185,8 +181,6 @@ const translations = {
     'benefits.item2': 'Thorough ADHD assessment by specialists',
     'benefits.item3': 'Ongoing support and follow-up',
     'benefits.item4': 'Contribute to research that helps others',
-    'benefits.item5': 'Complete the study and keep using the device free for 12 months',
-
     // Important info
     'important.title': 'Important to Know',
     'important.text': 'The study is placebo-controlled. Half of the participants receive an active light device, and half receive a device without active 40 Hz stimulation. Neither you nor the researchers know which group you are in.',
